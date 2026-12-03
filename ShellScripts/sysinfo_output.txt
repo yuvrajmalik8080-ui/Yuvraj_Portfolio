@@ -1,0 +1,18 @@
+==========================================================
+Name: Himanshi Garg | Roll No: 2601730331 | Date: Thu, Nov 26, 2026 10:38:29 PM
+==========================================================
+
+1. CPU Model & Number of Cores:
+model name	: AMD Ryzen 5 7235HS                             
+Total CPU Cores: 8
+
+2. Memory Usage (Total & Used):
+Total RAM: 23.69 GB | Used RAM: 23.69 GB
+
+3. Top 3 Running Processes:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+  4194308       0       0          4  ?              0   Nov 25 System
+  4194444       0       0        140  ?              0   Nov 25 *** unknown ***
+  4194488       0       0        184  ?              0   Nov 25 Registry
+
+Report generated successfully.

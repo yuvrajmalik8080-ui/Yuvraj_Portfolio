@@ -1,0 +1,40 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1028 >> stream
+BT /F1 10 Tf 40 780 Td 14 TL
+(YUVRAJ MALIK) Tj T*
+(B.Tech CSE \(AI & ML\) | Batch 2026-2030 | Roll No: 2601730218) Tj T*
+(K.R. Mangalam University | Email: yuvraj.malik@gmail.com | GitHub: https://github.com) Tj T*
+() Tj T*
+(OBJECTIVE:) Tj T*
+(First-year B.Tech CSE \(AI & ML\) student skilled in Linux, Bash automation, Git & Web Dev.) Tj T*
+() Tj T*
+(EDUCATION:) Tj T*
+(- B.Tech in Computer Science & Engineering \(AI & ML\), K.R. Mangalam University \(2026-2030\)) Tj T*
+() Tj T*
+(TECHNICAL SKILLS:) Tj T*
+(- Operating Systems & Tools: Linux Command Line, Bash Shell Scripting, Git, GitHub, VS Code) Tj T*
+(- Programming & Web: Python Basics, HTML5, CSS3, REST APIs & JSON Parsing) Tj T*
+() Tj T*
+(KEY PROJECTS:) Tj T*
+(- DeveloperPortfolio & System Automation Suite \(GitHub: yuvraj-malik/yuvraj-portfolio\)) Tj T*
+(  * Built automated system diagnostics \(sysinfo.sh\) and compressed backup scripts \(backup.sh\)) Tj T*
+(  * Documented hardware specs, binary conversions, and deployed portfolio via GitHub Pages.) Tj T*
+ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001320 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1390
+%%EOF

@@ -1,0 +1,70 @@
+=== 1. ls -la ~ ===
+total 27544
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 22:29 ./
+drwxr-xr-x 1 LENOVO 197121        0 Nov 25 11:04 ../
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 11:11 .arduinoIDE/
+-rw-r--r-- 1 LENOVO 197121     1225 Nov  6 19:36 .bash_history
+drwxr-xr-x 1 LENOVO 197121        0 Nov 25 21:33 .copilot/
+-rw-r--r-- 1 LENOVO 197121       20 Oct 19 20:27 .filmora_tray_version
+-rw-r--r-- 1 LENOVO 197121      191 Nov  4 21:02 .gitconfig
+drwxr-xr-x 1 LENOVO 197121        0 Aug 31 20:59 .idlerc/
+drwxr-xr-x 1 LENOVO 197121        0 Sep  4 20:42 .ipython/
+-rw-r--r-- 1 LENOVO 197121       26 Nov  4 21:04 .lesshst
+drwxr-xr-x 1 LENOVO 197121        0 Oct  7 21:26 .vscode/
+drwxr-xr-x 1 LENOVO 197121        0 Jul 17 09:49 .vscode-shared/
+drwxr-xr-x 1 LENOVO 197121        0 Jul 17 14:20 ansel/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 AppData/
+lrwxrwxrwx 1 LENOVO 197121       31 Aug 18  2025 Application Data -> /c/Users/LENOVO/AppData/Roaming/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Contacts/
+lrwxrwxrwx 1 LENOVO 197121       59 Aug 18  2025 Cookies -> /c/Users/LENOVO/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 LENOVO 197121        0 Sep  6 22:18 CrossDevice/
+drwxr-xr-x 1 LENOVO 197121        0 Nov  4 21:08 cse103_lab/
+drwxr-xr-x 1 LENOVO 197121        0 Nov 25 22:08 DeveloperPortfolio/
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 22:37 DeveloperPortfolio_Backups/
+drwxr-xr-x 1 LENOVO 197121        0 Oct 20 21:06 Documents/
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 22:48 Downloads/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Favorites/
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 22:58 Himanshi_Portfolio/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Links/
+lrwxrwxrwx 1 LENOVO 197121       29 Aug 18  2025 Local Settings -> /c/Users/LENOVO/AppData/Local/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Music/
+lrwxrwxrwx 1 LENOVO 197121       25 Aug 18  2025 My Documents -> /c/Users/LENOVO/Documents/
+lrwxrwxrwx 1 LENOVO 197121       67 Aug 18  2025 NetHood -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+-rw-r--r-- 1 LENOVO 197121 17825792 Nov 26 15:17 NTUSER.DAT
+-rw-r--r-- 1 LENOVO 197121  4453376 Aug 18  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 LENOVO 197121  4575232 Aug 18  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 LENOVO 197121    73728 Nov 13 22:23 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TM.blf
+-rw-r--r-- 1 LENOVO 197121     4096 Nov 26 15:17 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TM.blf.cnpf
+-rw-r--r-- 1 LENOVO 197121   561152 Nov 13 22:23 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 LENOVO 197121     4096 Nov 26 15:17 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 LENOVO 197121   561152 Nov 13 22:23 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 LENOVO 197121     4096 Nov 26 15:17 NTUSER.DAT{003160c3-4f01-11f0-9fda-cf665d5fc404}.TMContainer00000000000000000002.regtrans-ms.cnpf
+-rw-r--r-- 1 LENOVO 197121       20 Aug 18  2025 ntuser.ini
+drwxr-xr-x 1 LENOVO 197121        0 Nov 26 20:56 OneDrive/
+lrwxrwxrwx 1 LENOVO 197121       67 Aug 18  2025 PrintHood -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 LENOVO 197121       56 Aug 18  2025 Recent -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Saved Games/
+drwxr-xr-x 1 LENOVO 197121        0 Aug 18  2025 Searches/
+lrwxrwxrwx 1 LENOVO 197121       56 Aug 18  2025 SendTo -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 LENOVO 197121       60 Aug 18  2025 Start Menu -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 LENOVO 197121       59 Aug 18  2025 Templates -> /c/Users/LENOVO/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 LENOVO 197121        0 Sep  7 21:49 Videos/
+drwxr-xr-x 1 LENOVO 197121        0 Nov 13 21:49 WPS Cloud/
+
+=== 2. ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      655     623     655      10180  cons1     197609 23:05:04 /usr/bin/ps
+      656     623     655      16120  cons1     197609 23:05:04 /usr/bin/bash
+      623       1     623      31044  cons1     197609 23:04:57 /usr/bin/bash
+      381       1     381      25396  cons0     197609 22:34:22 /usr/bin/bash
+
+=== 3. df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  116G  360G  25% /
+
+=== 4. Memory Usage (/proc/meminfo) ===
+MemTotal:       24842968 kB
+MemFree:        12484992 kB
+HighTotal:             0 kB
+HighFree:              0 kB
+LowTotal:       24842968 kB
